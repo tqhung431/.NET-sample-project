@@ -1,0 +1,9 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/AngularWithASP/.vs/AngularWithASP
+/AngularWithASP/angularwithasp.client/.vscode
+/AngularWithASP/AngularWithASP.Server/bin/Debug/net8.0
+/AngularWithASP/angularwithasp.client/obj/Debug
+/AngularWithASP/AngularWithASP.Server/obj/Debug/net8.0
